@@ -31,11 +31,14 @@ Fornecer uma base sólida de documentação que permite aos agentes de IA:
 ```
 vibe-speckit/
 ├── .assets/              # Assets do projeto (logos, imagens)
+├── .claude-config/       # Configurações do Claude
+├── .skills/              # Biblioteca de skills dos agentes
 ├── .trae/                # Regras específicas do ambiente TRAE
-├── .kilocode/            # Regras específicas do Kilocode
 ├── .workflows/           # Workflows para guiar o agente IA
 ├── AGENTS.md             # Guia central de contexto dos agentes
+├── AI-Brain/             # Base de conhecimento e contexto dos agentes
 ├── CLAUDE.md             # Documentação específica para Claude
+├── mcp.json              # Configuração de servidores MCP
 └── user_rules.md         # Regras globais do usuário
 ```
 
@@ -60,7 +63,7 @@ Os **Workflows** são fluxos estruturados que guiam o agente de IA em ações es
 
 As **Skills** são documentações em markdown que trazem habilidades necessárias aos agentes executarem trabalhos específicos.
 
-> ⚠️ **Em Construção**: Esta seção está sendo enriquecida. Planejamos baixar skills por categoria do [SkillsMP](https://skillsmp.com/).
+As skills ficam na pasta `.skills/`, uma pasta por skill, no padrão SKILL.md. Parte do acervo veio de coletâneas públicas como o [SkillsMP](https://skillsmp.com/); componentes de terceiros mantêm suas próprias licenças (ver [LICENSE](LICENSE)).
 
 ### 3. Rules
 
@@ -72,7 +75,6 @@ As **Rules** compõem a documentação global do usuário que direciona o agente
 |---------|-----------|
 | `user_rules.md` | Regras globais de usuário (TRAE SOLO) |
 | `.trae/rules/project_rules.md` | Regras específicas do ambiente TRAE |
-| `.kilocode/rules/byterover-rules.md` | Regras do Byterover MCP |
 
 #### Princípios Principais
 
